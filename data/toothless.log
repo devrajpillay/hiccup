@@ -1,0 +1,33 @@
+2026-09-08 14:16:46.291 Python[6902:43546] Persistent UI failed to open file file:///Users/apar/Library/Saved%20Application%20State/org.python.python.savedState/window_2.data: No such file or directory (2)
+/usr/local/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-bvqczr02'}
+  warnings.warn(
+[pywebview] Error while processing app.listener.model.model.align: unsupported callable
+[pywebview] Error while processing app.listener.model.model.detect_language: unsupported callable
+[pywebview] Error while processing app.listener.model.model.encode: unsupported callable
+[pywebview] Error while processing app.listener.model.model.generate: unsupported callable
+[pywebview] Error while processing app.listener.model.model.load_model: unsupported callable
+[pywebview] Error while processing app.listener.model.model.unload_model: unsupported callable
+IsMenuKeyEvent: found no unichar data in event; retranslated without deadkeys to produce ' '
+2026-09-24 13:29:31.771 Python[5213:40917] NSSpellServer dataFromCheckingString timed out, index is 1
+2026-09-24 13:29:32.363 Python[5213:40917] NSSpellServer dataFromCheckingString timed out, index is 2
+Intel MKL WARNING: Support of Intel(R) Streaming SIMD Extensions 4.2 (Intel(R) SSE4.2) enabled only processors has been deprecated. Intel oneAPI Math Kernel Library 2025.0 will require Intel(R) Advanced Vector Extensions (Intel(R) AVX) instructions.
+[pywebview] Error while processing app.listener.model.model.align: unsupported callable
+[pywebview] Error while processing app.listener.model.model.detect_language: unsupported callable
+[pywebview] Error while processing app.listener.model.model.encode: unsupported callable
+[pywebview] Error while processing app.listener.model.model.generate: unsupported callable
+[pywebview] Error while processing app.listener.model.model.load_model: unsupported callable
+[pywebview] Error while processing app.listener.model.model.unload_model: unsupported callable
+/usr/local/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-8f4drdam'}
+  warnings.warn(
+Intel MKL WARNING: Support of Intel(R) Streaming SIMD Extensions 4.2 (Intel(R) SSE4.2) enabled only processors has been deprecated. Intel oneAPI Math Kernel Library 2025.0 will require Intel(R) Advanced Vector Extensions (Intel(R) AVX) instructions.
+[pywebview] Error while processing app.listener.model.model.align: unsupported callable
+[pywebview] Error while processing app.listener.model.model.detect_language: unsupported callable
+[pywebview] Error while processing app.listener.model.model.encode: unsupported callable
+[pywebview] Error while processing app.listener.model.model.generate: unsupported callable
+[pywebview] Error while processing app.listener.model.model.load_model: unsupported callable
+[pywebview] Error while processing app.listener.model.model.unload_model: unsupported callable
+/usr/local/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-ql5ncmqb'}
+  warnings.warn(
+Intel MKL WARNING: Support of Intel(R) Streaming SIMD Extensions 4.2 (Intel(R) SSE4.2) enabled only processors has been deprecated. Intel oneAPI Math Kernel Library 2025.0 will require Intel(R) Advanced Vector Extensions (Intel(R) AVX) instructions.
+/usr/local/Cellar/python@3.14/3.14.6/Frameworks/Python.framework/Versions/3.14/lib/python3.14/multiprocessing/resource_tracker.py:475: UserWarning: resource_tracker: There appear to be 1 leaked semaphore objects to clean up at shutdown: {'/mp-dphp5e2x'}
+  warnings.warn(

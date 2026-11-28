@@ -1,0 +1,4 @@
+#!/bin/zsh
+cd "/Users/apar/TOOTHLESS"
+export PATH="/usr/local/bin:/opt/homebrew/bin:$PATH"
+exec "/Users/apar/TOOTHLESS/.venv/bin/python" -m toothless >> "/Users/apar/TOOTHLESS/data/toothless.log" 2>&1

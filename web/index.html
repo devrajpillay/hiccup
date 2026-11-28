@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TOOTHLESS · Personal intelligence</title>
+  <link rel="stylesheet" href="glass.css?v=2">
+  <script src="app.js?v=2" defer></script>
+</head>
+<body>
+<svg class="icon-defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs><symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 2.2 6.8L21 12l-6.8 2.2L12 21l-2.2-6.8L3 12l6.8-2.2Z"/></symbol><symbol id="i-note" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="18" rx="3"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol><symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol><symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol><symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14m-5-5 5 5-5 5"/></symbol><symbol id="i-link" viewBox="0 0 24 24"><path d="m10 13 4-4M8 15l-1 1a3.5 3.5 0 0 1-5-5l4-4a3.5 3.5 0 0 1 5 0m2 2 1-1a3.5 3.5 0 0 1 5 5l-4 4a3.5 3.5 0 0 1-5 0"/></symbol><symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="12" rx="3"/><path d="M5 11v1a7 7 0 0 0 14 0v-1m-7 8v3m-3 0h6"/></symbol><symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 7h5m4 0h7M4 17h9m4 0h3"/><circle cx="11" cy="7" r="2"/><circle cx="15" cy="17" r="2"/></symbol><symbol id="i-mac" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M9 21h6m-3-4v4"/></symbol><symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol><symbol id="i-send" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol><symbol id="i-pin" viewBox="0 0 24 24"><path d="m9 3 6 0-1 6 4 4v2H6v-2l4-4-1-6m3 12v6"/></symbol><symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol><symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol><symbol id="i-wave" viewBox="0 0 24 24"><path d="M4 10v4M8 6v12m4-15v18m4-15v12m4-8v4"/></symbol></defs></svg>
+<div id="app">
+  <header id="top" class="pywebview-drag-region">
+    <div class="brand"><div class="brand-mark"><img src="logo.png?v=2" alt=""></div><div><b>TOOTHLESS</b><small>PERSONAL INTELLIGENCE</small></div></div>
+    <div class="header-context"><span class="tiny-dot"></span><span id="ticker">Your space to think and do</span></div>
+    <div class="header-actions">
+      <button id="connectBtn" class="connection-button"><svg class="icon" aria-hidden="true"><use href="#i-link"/></svg><span>Connections</span><span class="connection-dot" id="connectionDot"></span></button>
+      <div class="winbtns">
+        <button data-win="top" aria-label="Keep window on top" aria-pressed="false" title="Keep window on top"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg></button>
+        <button data-win="min" aria-label="Minimize window"><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></button>
+        <button data-win="hide" aria-label="Hide window"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      </div>
+    </div>
+  </header>
+  <aside id="left" aria-label="Workspace">
+    <div class="workspace-heading"><span class="eyebrow">WORKSPACE</span><span class="workspace-number">01</span></div>
+    <button class="nav active" id="assistantNav" aria-label="Assistant"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg><span>Assistant</span><span class="nav-dot"></span></button>
+    <button class="nav" aria-label="My notes" data-open="notes"><svg class="icon" aria-hidden="true"><use href="#i-note"/></svg><span>My notes</span></button>
+    <button class="nav" aria-label="Daily reports" data-open="reports"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span>Daily reports</span></button>
+    <button class="new-chat" aria-label="New conversation" data-q="clear"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg><span>New conversation</span></button>
+    <div class="sidebar-divider"></div>
+    <section class="voice-card" aria-label="Voice controls">
+      <div class="section-title">Voice <span class="quiet-label" id="sttBig">Starting</span></div>
+      <div class="seg" id="modeSeg" aria-label="Listening mode">
+        <button data-mode="push" title="Hold the mic or Space to talk" aria-pressed="true">Hold</button>
+        <button data-mode="wake" title="Listen for the wake word Toothless" aria-pressed="false">Wake</button>
+        <button data-mode="always" title="Listen continuously" aria-pressed="false">Always</button>
+      </div>
+      <p id="modeHelp">On your terms. Hold to talk.</p>
+      <button class="setting-row" id="voiceBtn" aria-pressed="false"><span>Spoken replies</span><span class="switch" aria-hidden="true"></span></button>
+      <button class="setting-row" id="muteBtn" aria-pressed="false"><span>Mute microphone</span><span class="switch" aria-hidden="true"></span></button>
+      <span id="voiceName" hidden></span><span id="sttSpan" hidden></span>
+    </section>
+    <div class="sidebar-spacer"></div>
+    <button id="detailsBtn" aria-label="System details" class="nav details-button" aria-expanded="false" aria-controls="right"><svg class="icon" aria-hidden="true"><use href="#i-sliders"/></svg><span>System details</span><svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></button>
+    <div class="local-status"><span class="status-dot" id="bridgeDot"></span><div><span id="bridgeStatus">Starting up</span><small>Made for your Mac</small></div></div>
+  </aside>
+  <main id="workspace">
+    <section id="center" aria-label="Assistant">
+      <div class="session-head"><div><span class="session-title">Assistant</span><span class="session-subtitle">A little ahead of the everyday.</span></div><div class="state-pill"><span></span><span id="coreState" role="status">Standing by</span></div></div>
+      <div class="stage">
+        <div class="hero"><div class="core-wrap"><canvas id="core" aria-label="Animated assistant core"></canvas><div class="orb-caption"><span></span> TOOTHLESS CORE <span></span></div></div>
+          <div id="welcome"><p id="greeting" class="greeting">A space for your next great idea.</p><h1>Think it. <span>Let’s make it happen.</span></h1><p class="intro">A clear head. A helping hand. An assistant that’s yours.</p></div>
+        </div>
+        <div id="log" role="log" aria-label="Conversation" aria-live="polite" aria-relevant="additions text"></div>
+        <div id="suggestions" class="suggestions">
+          <button data-q="report"><span class="action-icon"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><span class="action-copy"><strong>A clearer day</strong><small>Create your daily report</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button data-say="Help me brainstorm ideas for my next project"><span class="action-icon"><svg class="icon" aria-hidden="true"><use href="#i-spark"/></svg></span><span class="action-copy"><strong>A fresh perspective</strong><small>Explore something new</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+          <button data-q="status"><span class="action-icon"><svg class="icon" aria-hidden="true"><use href="#i-mac"/></svg></span><span class="action-copy"><strong>A quick check-in</strong><small>See how your Mac is doing</small></span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></button>
+        </div>
+      </div>
+      <footer>
+        <div class="composer" id="composer"><button id="mic" title="Hold to talk, or hold Space" aria-label="Hold to talk" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></button><div class="composer-divider"></div><textarea id="input" rows="1" aria-label="Message Toothless" placeholder="What’s on your mind?" autocomplete="off"></textarea><button id="stopBtn" title="Stop response (Esc)" aria-label="Stop response" hidden><span></span></button><button id="send" aria-label="Send message" disabled><svg class="icon" aria-hidden="true"><use href="#i-send"/></svg></button></div>
+        <div class="footer-note"><span id="inputHint"><kbd>↵</kbd> send <span class="hint-divider">·</span> <kbd>space</kbd> hold to talk</span><span id="clock">LOCAL WORKSPACE</span></div>
+      </footer>
+    </section>
+    <aside id="right" aria-label="System details" hidden>
+      <div class="details-heading"><div><span class="eyebrow">AT A GLANCE</span><h2>Your Mac</h2></div><button id="closeDetails" aria-label="Close system details"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+      <section class="panel connection-card"><h4>Intelligence <span id="brainMode">—</span></h4><div id="brainBig">Starting up</div><div class="sub" id="brainSub">Checking your setup</div><span class="chip" id="brainChip">Waiting for app</span></section>
+      <section class="panel"><h4>System health <span id="sysNote">LOCAL</span></h4>
+        <div class="row"><span>CPU</span><span id="cpuV">—</span></div><div class="bar"><i id="cpuB"></i></div>
+        <div class="row"><span>Memory</span><span id="ramV">—</span></div><div class="bar"><i id="ramB"></i></div>
+        <div class="row"><span>Storage</span><span id="diskV">—</span></div><div class="bar"><i id="diskB"></i></div>
+        <div class="row"><span>Power</span><span id="batV">—</span></div><div class="bar"><i id="batB"></i></div>
+      </section>
+      <section class="panel"><h4>Agents <span id="agentsSpan"></span></h4><div id="agentDots" class="dots"></div><div id="agentSub" class="sub">Standing by</div></section>
+      <section class="panel"><h4>Memory <span id="memCount">—</span></h4><div class="sub">Say “remember that…” to teach me.</div></section>
+      <section class="panel activity-panel"><h4>Activity <span id="feedCount">0</span></h4><div id="feed"><p class="activity-empty">Actions appear here as we work.</p></div></section>
+    </aside>
+  </main>
+  <div id="toast" role="status" hidden></div>
+</div>
+<dialog id="connections"><form id="connectionForm"><div class="dialog-head"><div><div class="eyebrow">YOUR AI, CONNECTED</div><h2>Connections</h2></div><button id="closeConnections" type="button" aria-label="Close connections">×</button></div><p id="connectionSummary">Choose how Toothless thinks.</p><label for="provider">AI provider</label><select id="provider"><option value="auto">Automatic · use an available connection</option><option value="claude_cli">Claude · existing CLI login</option><option value="anthropic">Anthropic · API key</option><option value="gemini">Gemini · API key</option></select><label for="key">API key <span class="muted">optional if saved</span></label><input id="key" type="password" autocomplete="new-password" placeholder="Paste your provider key"><small id="savedKey">Your key stays on this Mac.</small><label for="model">Model <span class="muted">optional</span></label><input id="model" placeholder="Use configured model"><p class="help">For Claude login, run <code>claude auth login</code> in Terminal once, then reconnect here. Automatic checks Claude, Anthropic, then Gemini.</p><p id="connectionResult" role="status"></p><button id="saveConnection" type="submit">Save & reconnect</button><button type="button" class="advanced" data-env="1">Advanced configuration ↗</button></form></dialog>
+
+</body>
+</html>
